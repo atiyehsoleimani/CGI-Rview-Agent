@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "booking_id": 1,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 13,
+    "scheduled_at": "2026-10-14T17:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  },
+  {
+    "id": 2,
+    "booking_id": 21,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 14,
+    "scheduled_at": "2026-11-08T15:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  },
+  {
+    "id": 3,
+    "booking_id": 46,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 14,
+    "scheduled_at": "2026-11-01T13:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  },
+  {
+    "id": 4,
+    "booking_id": 71,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 13,
+    "scheduled_at": "2026-10-04T17:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  },
+  {
+    "id": 5,
+    "booking_id": 85,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 13,
+    "scheduled_at": "2026-11-02T17:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  },
+  {
+    "id": 6,
+    "booking_id": 88,
+    "type": "airport_pickup",
+    "vehicle_id": 2,
+    "driver_staff_id": 13,
+    "scheduled_at": "2026-10-31T16:30",
+    "status": "missed",
+    "note": "Assigned vehicle M-HT 102 was in repair; no replacement dispatched."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "room_id": 69,
+    "date": "2026-11-06",
+    "assigned_staff_id": 6,
+    "scheduled_by": "12:00",
+    "completed_at": "2026-11-06T17:08",
+    "status": "late",
+    "note": "Attendant covering two floors due to sick leave."
+  },
+  {
+    "id": 2,
+    "room_id": 28,
+    "date": "2026-10-08",
+    "assigned_staff_id": 6,
+    "scheduled_by": "12:00",
+    "completed_at": "2026-10-08T17:12",
+    "status": "late",
+    "note": "Attendant covering two floors due to sick leave."
+  },
+  {
+    "id": 3,
+    "room_id": 64,
+    "date": "2026-10-05",
+    "assigned_staff_id": 6,
+    "scheduled_by": "12:00",
+    "completed_at": "2026-10-05T17:08",
+    "status": "late",
+    "note": "Attendant covering two floors due to sick leave."
+  }
+]

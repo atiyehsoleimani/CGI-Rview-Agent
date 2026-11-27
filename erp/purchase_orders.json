@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "supplier_id": 1,
+    "item": "Treadmill drive belts",
+    "quantity": 4,
+    "ordered_at": "2026-10-10",
+    "eta": "2026-12-05",
+    "status": "ordered"
+  },
+  {
+    "id": 2,
+    "supplier_id": 2,
+    "item": "Wi-Fi access points",
+    "quantity": 2,
+    "ordered_at": "2026-10-28",
+    "eta": "2026-11-30",
+    "status": "ordered"
+  },
+  {
+    "id": 3,
+    "supplier_id": 3,
+    "item": "Filtration pump",
+    "quantity": 1,
+    "ordered_at": "2026-10-02",
+    "eta": "2026-11-25",
+    "status": "delayed"
+  },
+  {
+    "id": 4,
+    "supplier_id": 5,
+    "item": "RFID door readers",
+    "quantity": 12,
+    "ordered_at": "2026-11-05",
+    "eta": "2026-12-15",
+    "status": "pending_approval"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Treadmill TX-500 (x4)",
+    "category": "gym_equipment",
+    "location": "Gym, floor 0",
+    "installed": "2014-03-01",
+    "status": "faulty",
+    "department_id": 9
+  },
+  {
+    "id": 2,
+    "name": "Weight machine set",
+    "category": "gym_equipment",
+    "location": "Gym, floor 0",
+    "installed": "2013-09-15",
+    "status": "faulty",
+    "department_id": 9
+  },
+  {
+    "id": 3,
+    "name": "Outdoor pool filtration system",
+    "category": "pool",
+    "location": "Pool area",
+    "installed": "2016-05-20",
+    "status": "under_maintenance",
+    "department_id": 3
+  },
+  {
+    "id": 4,
+    "name": "Passenger elevator A",
+    "category": "elevator",
+    "location": "Main lobby",
+    "installed": "2010-01-10",
+    "status": "intermittent_faults",
+    "department_id": 3
+  },
+  {
+    "id": 5,
+    "name": "Passenger elevator B",
+    "category": "elevator",
+    "location": "Main lobby",
+    "installed": "2010-01-10",
+    "status": "operational",
+    "department_id": 3
+  },
+  {
+    "id": 6,
+    "name": "Wi-Fi access point AP-4F",
+    "category": "network",
+    "location": "Floor 4 corridor (covers 401-408)",
+    "installed": "2019-02-11",
+    "status": "faulty",
+    "department_id": 4
+  },
+  {
+    "id": 7,
+    "name": "IPTV / smart TV gateway",
+    "category": "network",
+    "location": "Server room",
+    "installed": "2020-06-30",
+    "status": "degraded",
+    "department_id": 4
+  },
+  {
+    "id": 8,
+    "name": "Door keycard system (RFID readers)",
+    "category": "access_control",
+    "location": "All guest floors",
+    "installed": "2015-11-03",
+    "status": "degraded",
+    "department_id": 4
+  },
+  {
+    "id": 9,
+    "name": "Central AC chiller",
+    "category": "hvac",
+    "location": "Roof",
+    "installed": "2012-07-22",
+    "status": "intermittent_faults",
+    "department_id": 3
+  }
+]

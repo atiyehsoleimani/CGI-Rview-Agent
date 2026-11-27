@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Front Desk",
+    "manager_staff_id": 1,
+    "phone_ext": "100"
+  },
+  {
+    "id": 2,
+    "name": "Housekeeping",
+    "manager_staff_id": 4,
+    "phone_ext": "200"
+  },
+  {
+    "id": 3,
+    "name": "Maintenance",
+    "manager_staff_id": 7,
+    "phone_ext": "300"
+  },
+  {
+    "id": 4,
+    "name": "IT",
+    "manager_staff_id": 10,
+    "phone_ext": "310"
+  },
+  {
+    "id": 5,
+    "name": "Transport",
+    "manager_staff_id": 12,
+    "phone_ext": "400"
+  },
+  {
+    "id": 6,
+    "name": "Concierge & Bell",
+    "manager_staff_id": 15,
+    "phone_ext": "150"
+  },
+  {
+    "id": 7,
+    "name": "Food & Beverage",
+    "manager_staff_id": 18,
+    "phone_ext": "500"
+  },
+  {
+    "id": 8,
+    "name": "Finance",
+    "manager_staff_id": 21,
+    "phone_ext": "600"
+  },
+  {
+    "id": 9,
+    "name": "Spa & Leisure",
+    "manager_staff_id": 23,
+    "phone_ext": "700"
+  }
+]

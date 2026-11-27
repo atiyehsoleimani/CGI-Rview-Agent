@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "name": "Maria Keller",
+    "department_id": 1,
+    "role": "Front Office Manager",
+    "email": "maria.keller@hotel.example",
+    "phone_ext": "10001",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Jonas Weber",
+    "department_id": 1,
+    "role": "Receptionist",
+    "email": "jonas.weber@hotel.example",
+    "phone_ext": "10002",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Lea Fischer",
+    "department_id": 1,
+    "role": "Receptionist",
+    "email": "lea.fischer@hotel.example",
+    "phone_ext": "10003",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Sofia Rossi",
+    "department_id": 2,
+    "role": "Executive Housekeeper",
+    "email": "sofia.rossi@hotel.example",
+    "phone_ext": "20004",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Ali Demir",
+    "department_id": 2,
+    "role": "Room Attendant",
+    "email": "ali.demir@hotel.example",
+    "phone_ext": "20005",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Anna Novak",
+    "department_id": 2,
+    "role": "Room Attendant",
+    "email": "anna.novak@hotel.example",
+    "phone_ext": "20006",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Thomas Braun",
+    "department_id": 3,
+    "role": "Chief Engineer",
+    "email": "thomas.braun@hotel.example",
+    "phone_ext": "30007",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Lukas Hoffmann",
+    "department_id": 3,
+    "role": "Maintenance Technician",
+    "email": "lukas.hoffmann@hotel.example",
+    "phone_ext": "30008",
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "Emre Yilmaz",
+    "department_id": 3,
+    "role": "Maintenance Technician",
+    "email": "emre.yilmaz@hotel.example",
+    "phone_ext": "30009",
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Sarah Klein",
+    "department_id": 4,
+    "role": "IT Manager",
+    "email": "sarah.klein@hotel.example",
+    "phone_ext": "31010",
+    "active": true
+  },
+  {
+    "id": 11,
+    "name": "David Schulz",
+    "department_id": 4,
+    "role": "IT Support Technician",
+    "email": "david.schulz@hotel.example",
+    "phone_ext": "31011",
+    "active": true
+  },
+  {
+    "id": 12,
+    "name": "Markus Wolf",
+    "department_id": 5,
+    "role": "Transport Supervisor",
+    "email": "markus.wolf@hotel.example",
+    "phone_ext": "40012",
+    "active": true
+  },
+  {
+    "id": 13,
+    "name": "Peter Lang",
+    "department_id": 5,
+    "role": "Shuttle Driver",
+    "email": "peter.lang@hotel.example",
+    "phone_ext": "40013",
+    "active": true
+  },
+  {
+    "id": 14,
+    "name": "Omar Haddad",
+    "department_id": 5,
+    "role": "Shuttle Driver",
+    "email": "omar.haddad@hotel.example",
+    "phone_ext": "40014",
+    "active": true
+  },
+  {
+    "id": 15,
+    "name": "Julia Becker",
+    "department_id": 6,
+    "role": "Head Concierge",
+    "email": "julia.becker@hotel.example",
+    "phone_ext": "15015",
+    "active": true
+  },
+  {
+    "id": 16,
+    "name": "Felix Schmitt",
+    "department_id": 6,
+    "role": "Bellboy",
+    "email": "felix.schmitt@hotel.example",
+    "phone_ext": "15016",
+    "active": true
+  },
+  {
+    "id": 17,
+    "name": "Noah Richter",
+    "department_id": 6,
+    "role": "Bellboy",
+    "email": "noah.richter@hotel.example",
+    "phone_ext": "15017",
+    "active": true
+  },
+  {
+    "id": 18,
+    "name": "Clara Neumann",
+    "department_id": 7,
+    "role": "F&B Manager",
+    "email": "clara.neumann@hotel.example",
+    "phone_ext": "50018",
+    "active": true
+  },
+  {
+    "id": 19,
+    "name": "Paul Zimmer",
+    "department_id": 7,
+    "role": "Room Service Attendant",
+    "email": "paul.zimmer@hotel.example",
+    "phone_ext": "50019",
+    "active": true
+  },
+  {
+    "id": 20,
+    "name": "Mia Krause",
+    "department_id": 7,
+    "role": "Chef de Partie",
+    "email": "mia.krause@hotel.example",
+    "phone_ext": "50020",
+    "active": true
+  },
+  {
+    "id": 21,
+    "name": "Hannah Koch",
+    "department_id": 8,
+    "role": "Finance Manager",
+    "email": "hannah.koch@hotel.example",
+    "phone_ext": "60021",
+    "active": true
+  },
+  {
+    "id": 22,
+    "name": "Tim Bauer",
+    "department_id": 8,
+    "role": "Billing Clerk",
+    "email": "tim.bauer@hotel.example",
+    "phone_ext": "60022",
+    "active": true
+  },
+  {
+    "id": 23,
+    "name": "Elena Popescu",
+    "department_id": 9,
+    "role": "Spa & Leisure Manager",
+    "email": "elena.popescu@hotel.example",
+    "phone_ext": "70023",
+    "active": true
+  },
+  {
+    "id": 24,
+    "name": "Ben Lehmann",
+    "department_id": 9,
+    "role": "Fitness Attendant",
+    "email": "ben.lehmann@hotel.example",
+    "phone_ext": "70024",
+    "active": true
+  }
+]

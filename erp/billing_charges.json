@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "booking_id": 27,
+    "description": "Late checkout fee",
+    "amount_eur": 50.0,
+    "charged_at": "2026-11-07T11:20",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 2,
+    "booking_id": 30,
+    "description": "Late checkout fee",
+    "amount_eur": 50.0,
+    "charged_at": "2026-10-22T09:05",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 3,
+    "booking_id": 33,
+    "description": "Breakfast",
+    "amount_eur": 20.0,
+    "charged_at": "2026-11-02T08:20",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 4,
+    "booking_id": 38,
+    "description": "Breakfast",
+    "amount_eur": 20.0,
+    "charged_at": "2026-11-16T12:05",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 5,
+    "booking_id": 39,
+    "description": "Late checkout fee",
+    "amount_eur": 50.0,
+    "charged_at": "2026-11-21T09:40",
+    "charged_by_staff_id": 22,
+    "status": "disputed"
+  },
+  {
+    "id": 6,
+    "booking_id": 48,
+    "description": "Resort fee",
+    "amount_eur": 35.0,
+    "charged_at": "2026-10-27T11:40",
+    "charged_by_staff_id": 2,
+    "status": "disputed"
+  },
+  {
+    "id": 7,
+    "booking_id": 52,
+    "description": "Minibar",
+    "amount_eur": 28.5,
+    "charged_at": "2026-11-07T09:20",
+    "charged_by_staff_id": 2,
+    "status": "disputed"
+  },
+  {
+    "id": 8,
+    "booking_id": 52,
+    "description": "Minibar",
+    "amount_eur": 28.5,
+    "charged_at": "2026-11-07T09:40",
+    "charged_by_staff_id": 3,
+    "status": "disputed_duplicate"
+  },
+  {
+    "id": 9,
+    "booking_id": 59,
+    "description": "Late checkout fee",
+    "amount_eur": 50.0,
+    "charged_at": "2026-10-28T11:40",
+    "charged_by_staff_id": 22,
+    "status": "disputed"
+  },
+  {
+    "id": 10,
+    "booking_id": 61,
+    "description": "Minibar",
+    "amount_eur": 28.5,
+    "charged_at": "2026-11-14T09:20",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 11,
+    "booking_id": 61,
+    "description": "Minibar",
+    "amount_eur": 28.5,
+    "charged_at": "2026-11-14T08:40",
+    "charged_by_staff_id": 3,
+    "status": "disputed_duplicate"
+  },
+  {
+    "id": 12,
+    "booking_id": 63,
+    "description": "Breakfast",
+    "amount_eur": 20.0,
+    "charged_at": "2026-10-04T09:05",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 13,
+    "booking_id": 70,
+    "description": "Resort fee",
+    "amount_eur": 35.0,
+    "charged_at": "2026-11-02T08:05",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 14,
+    "booking_id": 73,
+    "description": "Late checkout fee",
+    "amount_eur": 50.0,
+    "charged_at": "2026-11-06T12:40",
+    "charged_by_staff_id": 22,
+    "status": "disputed"
+  },
+  {
+    "id": 15,
+    "booking_id": 79,
+    "description": "Resort fee",
+    "amount_eur": 35.0,
+    "charged_at": "2026-10-22T08:40",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 16,
+    "booking_id": 81,
+    "description": "Resort fee",
+    "amount_eur": 35.0,
+    "charged_at": "2026-11-10T11:20",
+    "charged_by_staff_id": 22,
+    "status": "disputed"
+  },
+  {
+    "id": 17,
+    "booking_id": 84,
+    "description": "Breakfast",
+    "amount_eur": 20.0,
+    "charged_at": "2026-11-04T10:20",
+    "charged_by_staff_id": 3,
+    "status": "disputed"
+  },
+  {
+    "id": 18,
+    "booking_id": 94,
+    "description": "Breakfast",
+    "amount_eur": 20.0,
+    "charged_at": "2026-11-09T09:20",
+    "charged_by_staff_id": 2,
+    "status": "disputed"
+  }
+]
