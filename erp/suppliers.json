@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "FitPro Equipment GmbH",
+    "category": "gym_equipment",
+    "contact": "sales@fitpro.example"
+  },
+  {
+    "id": 2,
+    "name": "NetWave Solutions",
+    "category": "network",
+    "contact": "support@netwave.example"
+  },
+  {
+    "id": 3,
+    "name": "AquaTech Pools",
+    "category": "pool",
+    "contact": "service@aquatech.example"
+  },
+  {
+    "id": 4,
+    "name": "LiftCare Service AG",
+    "category": "elevator",
+    "contact": "dispatch@liftcare.example"
+  },
+  {
+    "id": 5,
+    "name": "SecureAccess Systems",
+    "category": "access_control",
+    "contact": "help@secureaccess.example"
+  }
+]

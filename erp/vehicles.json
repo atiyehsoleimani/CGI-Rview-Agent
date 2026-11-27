@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "plate": "M-HT 101",
+    "type": "Shuttle bus",
+    "capacity": 14,
+    "status": "in_service"
+  },
+  {
+    "id": 2,
+    "plate": "M-HT 102",
+    "type": "Shuttle bus",
+    "capacity": 14,
+    "status": "in_repair"
+  },
+  {
+    "id": 3,
+    "plate": "M-HT 203",
+    "type": "Van",
+    "capacity": 7,
+    "status": "in_service"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "booking_id": 2,
+    "tag_no": "LG-83563",
+    "pieces": 1,
+    "handled_by_staff_id": 16,
+    "received_at": "2026-10-28T13:10",
+    "delivered_at": "2026-10-28T16:15",
+    "status": "delayed",
+    "note": "Bag sent to wrong floor; found in storage room."
+  },
+  {
+    "id": 2,
+    "booking_id": 6,
+    "tag_no": "LG-59823",
+    "pieces": 2,
+    "handled_by_staff_id": 16,
+    "received_at": "2026-10-26T13:10",
+    "delivered_at": "2026-10-26T16:15",
+    "status": "delayed",
+    "note": "Bag sent to wrong floor; found in storage room."
+  },
+  {
+    "id": 3,
+    "booking_id": 68,
+    "tag_no": "LG-13201",
+    "pieces": 1,
+    "handled_by_staff_id": 16,
+    "received_at": "2026-10-31T14:10",
+    "delivered_at": "2026-10-31T17:15",
+    "status": "delayed",
+    "note": "Bag sent to wrong floor; found in storage room."
+  },
+  {
+    "id": 4,
+    "booking_id": 92,
+    "tag_no": "LG-55508",
+    "pieces": 3,
+    "handled_by_staff_id": 16,
+    "received_at": "2026-10-15T13:10",
+    "delivered_at": "2026-10-15T16:15",
+    "status": "delayed",
+    "note": "Bag sent to wrong floor; found in storage room."
+  },
+  {
+    "id": 5,
+    "booking_id": 100,
+    "tag_no": "LG-74038",
+    "pieces": 3,
+    "handled_by_staff_id": 16,
+    "received_at": "2026-10-20T16:10",
+    "delivered_at": "2026-10-20T19:15",
+    "status": "delayed",
+    "note": "Bag sent to wrong floor; found in storage room."
+  }
+]

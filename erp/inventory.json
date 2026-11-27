@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "item": "Bath towels",
+    "location": "Housekeeping store",
+    "quantity": 420,
+    "reorder_level": 300
+  },
+  {
+    "id": 2,
+    "item": "Minibar snack packs",
+    "location": "F&B store",
+    "quantity": 95,
+    "reorder_level": 120
+  },
+  {
+    "id": 3,
+    "item": "RFID keycards",
+    "location": "Front desk",
+    "quantity": 140,
+    "reorder_level": 200
+  },
+  {
+    "id": 4,
+    "item": "Treadmill drive belts",
+    "location": "Maintenance store",
+    "quantity": 0,
+    "reorder_level": 2
+  },
+  {
+    "id": 5,
+    "item": "Wi-Fi access points (spare)",
+    "location": "IT store",
+    "quantity": 0,
+    "reorder_level": 2
+  },
+  {
+    "id": 6,
+    "item": "Pool chlorine (kg)",
+    "location": "Pool plant room",
+    "quantity": 60,
+    "reorder_level": 40
+  }
+]

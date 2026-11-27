@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Diana",
+    "email": "diana@guest.example",
+    "phone": "+49 151 2867825",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 2,
+    "name": "Tina",
+    "email": "tina@guest.example",
+    "phone": "+49 151 2458591",
+    "loyalty_tier": "platinum"
+  },
+  {
+    "id": 3,
+    "name": "George",
+    "email": "george@guest.example",
+    "phone": "+49 151 8038374",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 4,
+    "name": "Ian",
+    "email": "ian@guest.example",
+    "phone": "+49 151 4612365",
+    "loyalty_tier": "silver"
+  },
+  {
+    "id": 5,
+    "name": "Fiona",
+    "email": "fiona@guest.example",
+    "phone": "+49 151 8707870",
+    "loyalty_tier": "platinum"
+  },
+  {
+    "id": 6,
+    "name": "Nina",
+    "email": "nina@guest.example",
+    "phone": "+49 151 4226067",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 7,
+    "name": "Laura",
+    "email": "laura@guest.example",
+    "phone": "+49 151 8606962",
+    "loyalty_tier": "silver"
+  },
+  {
+    "id": 8,
+    "name": "Oscar",
+    "email": "oscar@guest.example",
+    "phone": "+49 151 4684531",
+    "loyalty_tier": "silver"
+  },
+  {
+    "id": 9,
+    "name": "Charlie",
+    "email": "charlie@guest.example",
+    "phone": "+49 151 5491946",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 10,
+    "name": "Alice",
+    "email": "alice@guest.example",
+    "phone": "+49 151 8698256",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 11,
+    "name": "Quinn",
+    "email": "quinn@guest.example",
+    "phone": "+49 151 7700828",
+    "loyalty_tier": "silver"
+  },
+  {
+    "id": 12,
+    "name": "Kevin",
+    "email": "kevin@guest.example",
+    "phone": "+49 151 3564251",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 13,
+    "name": "Julia",
+    "email": "julia@guest.example",
+    "phone": "+49 151 3710343",
+    "loyalty_tier": "platinum"
+  },
+  {
+    "id": 14,
+    "name": "Evan",
+    "email": "evan@guest.example",
+    "phone": "+49 151 2321324",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 15,
+    "name": "Rachel",
+    "email": "rachel@guest.example",
+    "phone": "+49 151 1120642",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 16,
+    "name": "Paula",
+    "email": "paula@guest.example",
+    "phone": "+49 151 9147706",
+    "loyalty_tier": "gold"
+  },
+  {
+    "id": 17,
+    "name": "Bob",
+    "email": "bob@guest.example",
+    "phone": "+49 151 1852264",
+    "loyalty_tier": "none"
+  },
+  {
+    "id": 18,
+    "name": "Steve",
+    "email": "steve@guest.example",
+    "phone": "+49 151 1744682",
+    "loyalty_tier": "gold"
+  },
+  {
+    "id": 19,
+    "name": "Mike",
+    "email": "mike@guest.example",
+    "phone": "+49 151 4585314",
+    "loyalty_tier": "platinum"
+  },
+  {
+    "id": 20,
+    "name": "Hannah",
+    "email": "hannah@guest.example",
+    "phone": "+49 151 8186990",
+    "loyalty_tier": "silver"
+  }
+]

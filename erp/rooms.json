@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "number": "101",
+    "floor": 1,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 2,
+    "number": "102",
+    "floor": 1,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 3,
+    "number": "103",
+    "floor": 1,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 4,
+    "number": "104",
+    "floor": 1,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 5,
+    "number": "105",
+    "floor": 1,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 6,
+    "number": "106",
+    "floor": 1,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 7,
+    "number": "107",
+    "floor": 1,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 8,
+    "number": "108",
+    "floor": 1,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 9,
+    "number": "201",
+    "floor": 2,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 10,
+    "number": "202",
+    "floor": 2,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 11,
+    "number": "203",
+    "floor": 2,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 12,
+    "number": "204",
+    "floor": 2,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 13,
+    "number": "205",
+    "floor": 2,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 14,
+    "number": "206",
+    "floor": 2,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 15,
+    "number": "207",
+    "floor": 2,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 16,
+    "number": "208",
+    "floor": 2,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 17,
+    "number": "301",
+    "floor": 3,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 18,
+    "number": "302",
+    "floor": 3,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 19,
+    "number": "303",
+    "floor": 3,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 20,
+    "number": "304",
+    "floor": 3,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 21,
+    "number": "305",
+    "floor": 3,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 22,
+    "number": "306",
+    "floor": 3,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 23,
+    "number": "307",
+    "floor": 3,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 24,
+    "number": "308",
+    "floor": 3,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 25,
+    "number": "401",
+    "floor": 4,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 26,
+    "number": "402",
+    "floor": 4,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 27,
+    "number": "403",
+    "floor": 4,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 28,
+    "number": "404",
+    "floor": 4,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 29,
+    "number": "405",
+    "floor": 4,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 30,
+    "number": "406",
+    "floor": 4,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 31,
+    "number": "407",
+    "floor": 4,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 32,
+    "number": "408",
+    "floor": 4,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 33,
+    "number": "501",
+    "floor": 5,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 34,
+    "number": "502",
+    "floor": 5,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 35,
+    "number": "503",
+    "floor": 5,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 36,
+    "number": "504",
+    "floor": 5,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 37,
+    "number": "505",
+    "floor": 5,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 38,
+    "number": "506",
+    "floor": 5,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 39,
+    "number": "507",
+    "floor": 5,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 40,
+    "number": "508",
+    "floor": 5,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 41,
+    "number": "601",
+    "floor": 6,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 42,
+    "number": "602",
+    "floor": 6,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 43,
+    "number": "603",
+    "floor": 6,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 44,
+    "number": "604",
+    "floor": 6,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 45,
+    "number": "605",
+    "floor": 6,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 46,
+    "number": "606",
+    "floor": 6,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 47,
+    "number": "607",
+    "floor": 6,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 48,
+    "number": "608",
+    "floor": 6,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "standard"
+  },
+  {
+    "id": 49,
+    "number": "701",
+    "floor": 7,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 50,
+    "number": "702",
+    "floor": 7,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 51,
+    "number": "703",
+    "floor": 7,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 52,
+    "number": "704",
+    "floor": 7,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 53,
+    "number": "705",
+    "floor": 7,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 54,
+    "number": "706",
+    "floor": 7,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 55,
+    "number": "707",
+    "floor": 7,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 56,
+    "number": "708",
+    "floor": 7,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 57,
+    "number": "801",
+    "floor": 8,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 58,
+    "number": "802",
+    "floor": 8,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 59,
+    "number": "803",
+    "floor": 8,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 60,
+    "number": "804",
+    "floor": 8,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 61,
+    "number": "805",
+    "floor": 8,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 62,
+    "number": "806",
+    "floor": 8,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 63,
+    "number": "807",
+    "floor": 8,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 64,
+    "number": "808",
+    "floor": 8,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 65,
+    "number": "901",
+    "floor": 9,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 66,
+    "number": "902",
+    "floor": 9,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 67,
+    "number": "903",
+    "floor": 9,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 68,
+    "number": "904",
+    "floor": 9,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 69,
+    "number": "905",
+    "floor": 9,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 70,
+    "number": "906",
+    "floor": 9,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 71,
+    "number": "907",
+    "floor": 9,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 72,
+    "number": "908",
+    "floor": 9,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 73,
+    "number": "1001",
+    "floor": 10,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 74,
+    "number": "1002",
+    "floor": 10,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 75,
+    "number": "1003",
+    "floor": 10,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 76,
+    "number": "1004",
+    "floor": 10,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 77,
+    "number": "1005",
+    "floor": 10,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 78,
+    "number": "1006",
+    "floor": 10,
+    "type": "Twin",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 79,
+    "number": "1007",
+    "floor": 10,
+    "type": "Double",
+    "status": "available",
+    "soundproofing": "enhanced"
+  },
+  {
+    "id": 80,
+    "number": "1008",
+    "floor": 10,
+    "type": "Suite",
+    "status": "available",
+    "soundproofing": "enhanced"
+  }
+]

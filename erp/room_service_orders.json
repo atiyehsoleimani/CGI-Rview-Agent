@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "booking_id": 14,
+    "room_id": 15,
+    "items": [
+      "Pasta carbonara"
+    ],
+    "ordered_at": "2026-10-31T18:15",
+    "delivered_at": "2026-10-31T20:20",
+    "delivered_by_staff_id": 20,
+    "status": "delivered_late"
+  },
+  {
+    "id": 2,
+    "booking_id": 18,
+    "room_id": 3,
+    "items": [
+      "Burger",
+      "Salad"
+    ],
+    "ordered_at": "2026-11-16T19:15",
+    "delivered_at": "2026-11-16T21:20",
+    "delivered_by_staff_id": 19,
+    "status": "delivered_late"
+  },
+  {
+    "id": 3,
+    "booking_id": 37,
+    "room_id": 24,
+    "items": [
+      "Club sandwich",
+      "Fries"
+    ],
+    "ordered_at": "2026-11-16T21:15",
+    "delivered_at": "2026-11-16T23:20",
+    "delivered_by_staff_id": 19,
+    "status": "delivered_late"
+  },
+  {
+    "id": 4,
+    "booking_id": 74,
+    "room_id": 55,
+    "items": [
+      "Pasta carbonara"
+    ],
+    "ordered_at": "2026-11-12T21:15",
+    "delivered_at": "2026-11-12T23:20",
+    "delivered_by_staff_id": 20,
+    "status": "delivered_late"
+  },
+  {
+    "id": 5,
+    "booking_id": 80,
+    "room_id": 62,
+    "items": [
+      "Pasta carbonara"
+    ],
+    "ordered_at": "2026-10-13T19:15",
+    "delivered_at": "2026-10-13T21:20",
+    "delivered_by_staff_id": 20,
+    "status": "delivered_late"
+  }
+]
