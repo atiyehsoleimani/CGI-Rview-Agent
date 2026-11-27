@@ -20,6 +20,8 @@ CACHE_FILE = ROOT / "triage_cache.json"
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
 CHAT_MODEL = os.getenv("CHAT_MODEL", "qwen3.5:4b")
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "embeddinggemma")
+URGENCY_COLORS = {"High": "#d62728", "Medium": "#ff7f0e", "Low": "#9e9e9e"}
+URGENCY_BADGES = {"High": "🔴", "Medium": "🟠", "Low": "⚪"}
 
 client = OpenAI(base_url=f"{OLLAMA_BASE_URL}/v1", api_key="ollama", timeout=90, max_retries=0)
 
@@ -335,7 +337,7 @@ with v1:
     for col_name in ["High", "Medium", "Low"]:
         if col_name not in urgency_topic_ct.columns:
             urgency_topic_ct[col_name] = 0
-    st.bar_chart(urgency_topic_ct[["High", "Medium", "Low"]])
+    st.bar_chart(urgency_topic_ct[list(URGENCY_COLORS)], color=list(URGENCY_COLORS.values()))
 
 with v2:
     st.markdown("**2. Daily Review Volume & High-Urgency Spikes**")
@@ -345,7 +347,7 @@ with v2:
         "Total Reviews": daily_df.groupby("date").size(),
         "High Urgency": daily_df[daily_df["urgency"] == "High"].groupby("date").size(),
     }).fillna(0).sort_index()
-    st.line_chart(trend)
+    st.line_chart(trend, color=["#1f77b4", URGENCY_COLORS["High"]])
 
 v3, v4 = st.columns(2)
 
@@ -355,7 +357,7 @@ with v3:
     for col_name in ["High", "Medium", "Low"]:
         if col_name not in dept_urgency_ct.columns:
             dept_urgency_ct[col_name] = 0
-    st.bar_chart(dept_urgency_ct[["High", "Medium", "Low"]])
+    st.bar_chart(dept_urgency_ct[list(URGENCY_COLORS)], color=list(URGENCY_COLORS.values()))
 
 with v4:
     st.markdown("**4. Average Star Rating by Topic**")
@@ -488,7 +490,7 @@ filtered = df[df["urgency"].isin(selected_urgencies) & df["department"].isin(sel
 
 for _, row in filtered.iterrows():
     rid = row["review_id"]
-    badge = "🔴" if row["urgency"] == "High" else ("🟡" if row["urgency"] == "Medium" else "🟢")
+    badge = URGENCY_BADGES.get(row["urgency"], "⚪")
     ticket_status = " • 🎟️ Jira Ready" if rid in st.session_state["jira_tickets"] else ""
 
     with st.expander(f"{badge} [{rid}] {row['topic']} → {row['department']} | {row['customer_name']} ({row['rating']}★){ticket_status}"):
