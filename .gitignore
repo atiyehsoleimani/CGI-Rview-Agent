@@ -1,2 +1,5 @@
 __pycache__/
 *.py[cod]
+.venv/
+vector_db/semantic.sqlite3
+vector_db/.semantic-*/

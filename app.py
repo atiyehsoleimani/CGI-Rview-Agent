@@ -1,7 +1,5 @@
 import json
 import os
-import re
-import time
 from pathlib import Path
 
 import pandas as pd
@@ -10,16 +8,50 @@ import requests
 import streamlit as st
 from openai import OpenAI
 
+from review_agent import ReviewAgent, evidence_revision, format_sources
+from semantic_store import KnowledgeSearch, OllamaEmbedder
+
 st.set_page_config(page_title="Hotel Review Triage & Jira Hub", layout="wide")
 st.title("🏨 Hotel Review-to-Action & Jira Ticket Hub")
-st.caption("Powered by local `qwen3.5:4b` via Ollama • Includes visual triage analytics, department efficiency tracking, and Jira ticket generation")
+st.caption("Evidence-grounded hotel review agent | Powered by local `qwen3.5:4b` via Ollama • Includes visual triage analytics, department efficiency tracking, and Jira ticket generation")
 
-CACHE_FILE = Path("triage_cache.json")
+ROOT = Path(__file__).resolve().parent
+CACHE_FILE = ROOT / "triage_cache.json"
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
+CHAT_MODEL = os.getenv("CHAT_MODEL", "qwen3.5:4b")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "embeddinggemma")
 
-client = OpenAI(
-    base_url="http://localhost:11434/v1",
-    api_key="ollama",
-)
+client = OpenAI(base_url=f"{OLLAMA_BASE_URL}/v1", api_key="ollama", timeout=90, max_retries=0)
+
+
+@st.cache_resource
+def get_review_agent(revision, chat_model, embedding_model, base_url):
+    return ReviewAgent(
+        client=client, model=chat_model, root=ROOT,
+        knowledge_tool=KnowledgeSearch(ROOT, OllamaEmbedder(base_url, embedding_model)),
+    )
+
+
+def render_evidence(result):
+    st.caption(f"Retrieval: {result.get('retrieval_mode', 'unknown')} | Generation: {result.get('generation_mode', 'unknown')}")
+    st.caption(result.get("data_notice", ""))
+    for warning in result.get("evidence_warnings", []):
+        st.warning(warning)
+    with st.expander("Cited knowledge and ERP records"):
+        for source in result.get("sources", []):
+            st.markdown(f"**[{source['source_id']}] {source['label']}**")
+            st.caption(source["path"])
+            if source["kind"] == "handbook":
+                st.caption(f"{source['document_code']} | lines {source['line_start']}-{source['line_end']} | similarity {source['score']:.3f}")
+                st.write(source["excerpt"])
+            else:
+                st.caption(f"Match: {source['scope']} - {source['match_reason']}")
+                st.json(source["record"])
+        if not result.get("sources"):
+            st.info("No supporting sources retrieved; confirm booking details and investigate before acting.")
+    with st.expander("Retrieval tool results"):
+        st.json(result.get("tool_trace", []))
+        st.json(result.get("retrieved_sources", []))
 
 
 def _mock_analyze_review(review_text: str) -> dict:
@@ -65,47 +97,10 @@ def _mock_analyze_review(review_text: str) -> dict:
     }
 
 
-def _parse_json_response(raw_content: str) -> dict:
-    cleaned = re.sub(r"<think>.*?</think>", "", raw_content, flags=re.DOTALL).strip()
-    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.MULTILINE).strip()
-    match = re.search(r"\{.*\}", cleaned, flags=re.DOTALL)
-    payload = match.group(0) if match else cleaned
-    return json.loads(payload)
-
-
-def analyze_review_with_ai(review_text: str, use_mock_only: bool = False) -> dict:
-    if use_mock_only:
-        time.sleep(0.02)
-        return _mock_analyze_review(review_text)
-
-    prompt = f"""
-    You are an expert hotel manager triage system. Analyze this review: "{review_text}"
-    Output a JSON object with exact keys:
-    - "topic": one of ["Technical", "Billing", "Logistics", "Facilities", "General Praise"]
-    - "urgency": one of ["High", "Medium", "Low"]
-    - "department": one of ["IT Support", "Finance", "Operations", "Maintenance", "Management"]
-    - "suggested_solution": 1 concise sentence
-    - "draft_response": polite email to the guest
-    Return ONLY valid JSON.
-    """
-    try:
-        response = client.chat.completions.create(
-            model="qwen3.5:4b",
-            messages=[{"role": "user", "content": prompt}],
-            response_format={"type": "json_object"},
-        )
-        content = response.choices[0].message.content or ""
-        data = _parse_json_response(content)
-        return {
-            "topic": data.get("topic", "General Praise"),
-            "urgency": data.get("urgency", "Low"),
-            "department": data.get("department", "Management"),
-            "suggested_solution": data.get("suggested_solution", "Review and follow up with guest."),
-            "draft_response": data.get("draft_response", "Thank you for your feedback."),
-        }
-    except Exception:
-        time.sleep(0.02)
-        return _mock_analyze_review(review_text)
+def analyze_review_with_ai(review_text: str, use_mock_only: bool = False, review_context: dict | None = None) -> dict:
+    context = {**(review_context or {}), "review_text": review_text}
+    agent = get_review_agent(evidence_revision(ROOT), CHAT_MODEL, EMBEDDING_MODEL, OLLAMA_BASE_URL)
+    return agent.run(context, _mock_analyze_review(review_text), offline=use_mock_only)
 
 
 def build_jira_payload(
@@ -126,7 +121,10 @@ def build_jira_payload(
         f"Topic: {row['topic']} | Urgency: {row['urgency']}\n\n"
         f"Guest Review:\n{row['review_text']}\n\n"
         f"Recommended Action:\n{solution}\n\n"
-        f"Draft Guest Reply:\n{row['draft_response']}"
+        f"Draft Guest Reply:\n{row['draft_response']}\n\n"
+        f"Evidence Sources:\n{format_sources(row.get('sources', []))}\n\n"
+        f"Evidence Limitations:\n{row.get('data_notice', '')}\n"
+        + "\n".join(row.get("evidence_warnings", []))
     )
 
     return {
@@ -189,7 +187,7 @@ def save_cache(cache_data: dict) -> None:
 @st.cache_data
 def load_reviews_csv() -> pd.DataFrame:
     try:
-        return pd.read_csv("hotel_reviews.csv")
+        return pd.read_csv(ROOT / "hotel_reviews.csv")
     except FileNotFoundError:
         return pd.DataFrame()
 
@@ -204,11 +202,12 @@ if "quick_urgency" not in st.session_state:
 with st.sidebar:
     st.header("⚙️ Triage & Demo Controls")
     sample_size = st.slider("Reviews to analyze", min_value=10, max_value=100, value=25, step=5)
-    use_mock_only = st.checkbox("Use instant mock AI (skip Ollama)", value=False)
+    use_mock_only = st.checkbox("Use offline evidence demo (skip Ollama)", value=False)
     use_disk_cache = st.checkbox("Use disk cache (`triage_cache.json`)", value=True)
 
     if st.button("🔄 Re-run Analysis", use_container_width=True):
         st.session_state.pop("processed_df", None)
+        get_review_agent.clear()
         if not use_disk_cache and CACHE_FILE.exists():
             CACHE_FILE.unlink()
         st.rerun()
@@ -216,6 +215,27 @@ with st.sidebar:
     st.divider()
     st.caption("Optional Live Jira Env Vars:")
     st.code("JIRA_BASE_URL\nJIRA_USER_EMAIL\nJIRA_API_TOKEN\nJIRA_PROJECT_KEY", language="text")
+
+with st.expander("Analyze a review with knowledge and ERP evidence"):
+    with st.form("grounded_review"):
+        review_input = st.text_area("Guest review")
+        guest_input = st.text_input("Guest name (optional, used to match ERP bookings)")
+        date_input = st.text_input("Review date (YYYY-MM-DD, optional)")
+        submitted = st.form_submit_button("Find evidence and recommend actions")
+    if submitted:
+        if review_input.strip():
+            with st.spinner("Retrieving knowledge and ERP evidence..."):
+                st.session_state["custom_analysis"] = analyze_review_with_ai(
+                    review_input, use_mock_only,
+                    {"customer_name": guest_input, "date": date_input},
+                )
+        else:
+            st.warning("Enter a review to analyze.")
+    if "custom_analysis" in st.session_state:
+        custom = st.session_state["custom_analysis"]
+        st.write(custom["suggested_solution"])
+        render_evidence(custom)
+        st.write(custom["draft_response"])
 
 df_raw = load_reviews_csv()
 if df_raw.empty:
@@ -225,20 +245,21 @@ if df_raw.empty:
 df_subset = df_raw.head(sample_size).copy()
 
 # --- PROCESS REVIEWS ---
-if "processed_df" not in st.session_state or len(st.session_state["processed_df"]) != sample_size:
+analysis_signature = f"{sample_size}:{use_mock_only}:{evidence_revision(ROOT)}:{CHAT_MODEL}:{EMBEDDING_MODEL}:{OLLAMA_BASE_URL}"
+if "processed_df" not in st.session_state or st.session_state.get("analysis_signature") != analysis_signature:
     cache = load_cache() if use_disk_cache else {}
     progress = st.progress(0)
     status = st.empty()
     rows_out = []
 
     for _, row in df_subset.iterrows():
-        cache_key = f"{row['review_id']}::{row['review_text']}::mock={use_mock_only}"
-        if use_disk_cache and cache_key in cache:
+        cache_key = json.dumps([analysis_signature, row.to_dict()], sort_keys=True)
+        if use_disk_cache and cache_key in cache and (use_mock_only or (cache[cache_key].get("generation_mode") == "model_grounded" and cache[cache_key].get("retrieval_mode") == "semantic")):
             ai = cache[cache_key]
         else:
             status.text(f"Analyzing {len(rows_out) + 1} of {len(df_subset)} ({row['review_id']})...")
-            ai = analyze_review_with_ai(row["review_text"], use_mock_only=use_mock_only)
-            if use_disk_cache:
+            ai = analyze_review_with_ai(row["review_text"], use_mock_only=use_mock_only, review_context=row.to_dict())
+            if use_disk_cache and (use_mock_only or (ai["generation_mode"] == "model_grounded" and ai["retrieval_mode"] == "semantic")):
                 cache[cache_key] = ai
 
         rows_out.append({
@@ -257,6 +278,7 @@ if "processed_df" not in st.session_state or len(st.session_state["processed_df"
     progress.empty()
     status.empty()
     st.session_state["processed_df"] = pd.DataFrame(rows_out)
+    st.session_state["analysis_signature"] = analysis_signature
 
 df = st.session_state["processed_df"]
 
@@ -481,10 +503,11 @@ for _, row in filtered.iterrows():
         jira_solution = st.text_area(
             "Recommended Action / Resolution Note",
             value=row["suggested_solution"],
-            height=70,
-            key=f"sol_{rid}",
+            height=180,
+            key=f"sol_{rid}_{analysis_signature}",
         )
-        st.text_area("Draft Guest Response (Editable)", value=row["draft_response"], height=85, key=f"rep_{rid}")
+        render_evidence(row)
+        st.text_area("Draft Guest Response (Editable)", value=row["draft_response"], height=85, key=f"rep_{rid}_{analysis_signature}")
 
         c_btn1, c_btn2 = st.columns([1, 2])
         with c_btn1:
