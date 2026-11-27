@@ -1,0 +1,87 @@
+Harborlight sentence vector database
+
+Run commands from the CGI-Rview-Agent directory. Only Python's standard library
+is required. No embedding model, API key, model download, or network is used.
+
+FILES
+sentences.sqlite3  Searchable local store with documents, sentences, store_config.
+pgvector.sql      PostgreSQL/pgvector schema and the same sentence vectors.
+manifest.json     Counts, source hashes, encoder configuration, and limitations.
+
+REBUILD
+python vector_store.py build
+
+Rebuild replaces the local database snapshot. It refreshes changed documents and
+removes sentences belonging to sources no longer present under data. Sentence
+IDs are stable for unchanged document paths and sentence positions. Editing or
+inserting sentences can change the positions and IDs of subsequent sentences.
+Source SHA-256 hashes identify the indexed document version.
+
+SEARCH LOCALLY
+python vector_store.py search "airport shuttle taxi reimbursement" --limit 5
+python vector_store.py search "breakfast included charge" --topic Billing --limit 3
+
+The output includes cosine scores, sentences, and metadata. Scores measure lexical
+similarity and are not probabilities. All query text must use the same encoder
+as the stored vectors. Search scans the selected SQLite rows exactly in Python;
+there is no installed native SQLite vector extension or approximate vector index.
+
+METADATA
+Every sentence stores its document ID, title, code, version, source path, source
+hash, topic, owner, classification, effective date, page, section hierarchy,
+paragraph ID and index, sentence index within the paragraph and document,
+paragraph text, source paragraph line range, and character offsets into the
+whitespace-normalized paragraph. Vector algorithm and dimensions are included.
+Dates retain the source document's display format. Lines and indexes are one-based;
+character offsets are zero-based and the end offset is exclusive.
+
+CHUNKING
+Each Markdown prose sentence produces one vector row. Document attributes and
+headings become metadata rather than vectors. HTML page breaks, tables, fenced
+code, and formatting separators are excluded. English sentence segmentation is
+rule based, preserving common abbreviations, decimal numbers, and closing quotes.
+New document structures or languages may need a different sentence splitter.
+
+ENCODING
+The encoder hashes case-normalized word unigrams and adjacent word bigrams into
+1024 signed dimensions using BLAKE2b, sublinear counts, and L2 normalization.
+Vectors are stored as little-endian float32 blobs in SQLite and vector(1024) in
+the PostgreSQL export. Wi-Fi and wifi receive the same token normalization.
+Hash collisions and paraphrase misses are possible. These are lexical feature
+vectors, not semantic embeddings trained by a language model.
+
+POSTGRESQL IMPORT
+Use a PostgreSQL database where the pgvector extension is installed and the
+executing role can enable it and create the harborlight_vectors schema:
+
+psql -v ON_ERROR_STOP=1 -d YOUR_DATABASE -f vector_db/pgvector.sql
+
+The SQL import has not been executed in this environment. It creates isolated
+documents and sentences tables, JSONB metadata indexes, and topic/document
+indexes. It uses exact vector search without an approximate vector index.
+Repeat imports refresh sentences for the documents present in the export.
+Documents deleted from the source directory are NOT removed by this SQL export;
+remove their rows explicitly if maintaining an existing PostgreSQL collection.
+
+Generate a query vector using exactly the same encoder:
+python vector_store.py query-vector "airport shuttle taxi reimbursement"
+
+Use the emitted vector literal as the parameter for this PostgreSQL query:
+
+SELECT id, sentence, metadata,
+       1 - (embedding <=> $1::vector) AS cosine_similarity
+FROM harborlight_vectors.sentences
+WHERE metadata->>'topic' = $2
+ORDER BY embedding <=> $1::vector
+LIMIT 5;
+
+Bind $1 to the vector literal and $2 to a topic, such as Logistics, through your
+PostgreSQL driver. Remove the WHERE clause to search across all topics.
+pgvector reference: https://github.com/pgvector/pgvector
+
+VALIDATE
+python -m unittest test_vector_store -v
+
+Tests cover sentence boundaries and offsets, deterministic normalized vectors,
+metadata, database integrity, filtered retrieval, SQL export, stable rebuilds,
+stale local row removal, and complete coverage of the current document corpus.

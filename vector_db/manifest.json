@@ -1,0 +1,98 @@
+{
+  "created_at": "2026-11-27T10:38:53.935041+00:00",
+  "algorithm": "blake2b-signed-word-bigrams-l2-v1",
+  "dimensions": 1024,
+  "dtype": "float32",
+  "normalization": "L2",
+  "metric": "cosine",
+  "chunking": "one prose sentence",
+  "sentence_splitter": "rule-based-english-v1",
+  "document_count": 5,
+  "sentence_count": 803,
+  "topics": {
+    "Billing": 162,
+    "Facilities": 158,
+    "General Praise": 158,
+    "Logistics": 174,
+    "Technical": 151
+  },
+  "documents": [
+    {
+      "source_path": "data/billing/billing_and_folio_control_handbook.md",
+      "relative_path": "billing/billing_and_folio_control_handbook.md",
+      "topic": "Billing",
+      "document_title": "Harborlight Hotel Group - Billing and Folio Control Handbook",
+      "document_code": "HLG-FIN-BIL-001",
+      "document_version": "1.0",
+      "effective_date": "27 November 2026",
+      "owner": "Financial Controller",
+      "classification": "Internal operations - fictional company training material",
+      "content_sha256": "4d81dad5417d2c92053915bb42ff3d5a5cfc3bdf0619300d051faef9f7667fda",
+      "id": "357bea28e80feb0705773ccaa1e015648e653de6aef47abed084e6279ce51ad6",
+      "sentence_count": 162
+    },
+    {
+      "source_path": "data/facilities/facilities_management_handbook.md",
+      "relative_path": "facilities/facilities_management_handbook.md",
+      "topic": "Facilities",
+      "document_title": "Harborlight Hotel Group - Facilities Management Handbook",
+      "document_code": "HLG-ENG-FAC-001",
+      "document_version": "1.0",
+      "effective_date": "27 November 2026",
+      "owner": "Director of Engineering",
+      "classification": "Internal operations - fictional company training material",
+      "content_sha256": "60f24292f299c34610f7eeadbd49a0cee24ef03dc86ea5e2a45fd68308c8d0f8",
+      "id": "47f8327f74c3728fe7f84b9359529071bd10613ae34284763d71cdd85e1fd6f3",
+      "sentence_count": 158
+    },
+    {
+      "source_path": "data/general_praise/guest_experience_and_service_quality_handbook.md",
+      "relative_path": "general_praise/guest_experience_and_service_quality_handbook.md",
+      "topic": "General Praise",
+      "document_title": "Harborlight Hotel Group - Guest Experience and Service Quality Handbook",
+      "document_code": "HLG-MGT-GEX-001",
+      "document_version": "1.0",
+      "effective_date": "27 November 2026",
+      "owner": "Director of Guest Experience",
+      "classification": "Internal operations - fictional company training material",
+      "content_sha256": "261ef43fb6398dfe4b464f2ebe3a506e3ab4f96e1d87814cce226b9db33a8c9b",
+      "id": "2572785261b964cca18a2533f877eb046aac0d93cd31b819ccf4ccb15767ab33",
+      "sentence_count": 158
+    },
+    {
+      "source_path": "data/logistics/logistics_operations_handbook.md",
+      "relative_path": "logistics/logistics_operations_handbook.md",
+      "topic": "Logistics",
+      "document_title": "Harborlight Hotel Group \u2014 Logistics Operations Handbook",
+      "document_code": "HLG-OPS-LOG-001",
+      "document_version": "1.1",
+      "effective_date": "27 November 2026",
+      "owner": "Director of Operations",
+      "classification": "Internal training \u2014 fictional hackathon company data",
+      "content_sha256": "ded15f0cc58e4f97d4c2eaad16252535e495fd032a8fdf94f439f8eb8325817c",
+      "id": "ca59282f751dfdbe087850652b369d0a94671eb323fcbf02281aa521a61c1b60",
+      "sentence_count": 174
+    },
+    {
+      "source_path": "data/technical/technical_services_handbook.md",
+      "relative_path": "technical/technical_services_handbook.md",
+      "topic": "Technical",
+      "document_title": "Harborlight Hotel Group - Guest Technology and Building Systems Handbook",
+      "document_code": "HLG-ITS-TEC-001",
+      "document_version": "1.0",
+      "effective_date": "27 November 2026",
+      "owner": "Head of Technical Services",
+      "classification": "Internal operations - fictional company training material",
+      "content_sha256": "57370bd7f2f42f8de0f9a0f1b05205e91f660662c10ca7fbc7b7ba79c9382751",
+      "id": "76b645f041119780b317836d4a977176e2c865564695ec54eba79144cf0dcf01",
+      "sentence_count": 151
+    }
+  ],
+  "limitations": [
+    "Lexical hashing is not semantic embedding; collisions and paraphrase misses are possible.",
+    "Sentence segmentation is rule based, not a general language parser.",
+    "Headings, document attributes, HTML, fenced code, and tables are not sentence vectors.",
+    "SQLite search uses an exact scan; no native vector extension or approximate index.",
+    "PostgreSQL export has not been executed here. Reimport refreshes current documents but does not remove documents deleted from the source folder."
+  ]
+}
