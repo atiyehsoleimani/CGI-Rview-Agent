@@ -1,0 +1,457 @@
+{
+  "REV-001::the airport shuttle never showed up. had to pay for a taxi.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-002::Our luggage was lost by the bellboy for 3 hours.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-003::The gym equipment was outdated and broken.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-004::The gym equipment was outdated and broken.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-005::The Wi-Fi in room 402 was completely dead. Couldn't work.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-006::Our luggage was lost by the bellboy for 3 hours.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-007::The gym equipment was outdated and broken.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-008::HOUSEKEEPING DIDN'T CLEAN OUR ROOM UNTIL 5 PM.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-009::The spa was incredible. Best massage I've ever had.::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-010::Housekeeping didn't clean our room until 5 PM.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-011::The pool was closed for maintenance during our entire stay.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-012::The smart TV in the room wouldn't connect to the network.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-013::The elevator was out of order and we are on the 10th floor.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-014::Room service took 2 hours to arrive. Food was cold.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-015::The walls are paper thin. Could hear the neighbors all night.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-016::THE GYM EQUIPMENT WAS OUTDATED AND BROKEN.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-017::the walls are paper thin. could hear the neighbors all night.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-018::Room service took 2 hours to arrive. Food was cold.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-019::The breakfast buffet was delicious with so many options.::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-020::THE WI-FI IN ROOM 402 WAS COMPLETELY DEAD. COULDN'T WORK.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-021::The airport shuttle never showed up. Had to pay for a taxi.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-022::The view from the rooftop bar is stunning. Will be back!::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-023::the keycard reader on our door kept failing. had to walk to reception 3 times.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-024::The spa was incredible. Best massage I've ever had.::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-025::The keycard reader on our door kept failing. Had to walk to reception 3 times.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-001::the airport shuttle never showed up. had to pay for a taxi.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Contact the hotel's airport shuttle service to arrange for an alternative pickup or provide a refund for the taxi fare.",
+    "draft_response": "Subject: Re: Airport Shuttle Issue\nDear [Guest Name],\nThank you for bringing this issue to our attention. We apologize for the inconvenience caused by the missing airport shuttle. We will make sure to look into this matter and ensure that our shuttle service is functioning properly moving forward.\nSincerely,\n[Your Name]"
+  },
+  "REV-002::Our luggage was lost by the bellboy for 3 hours.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Reassign the bellboy to re-deliver the luggage to the guest immediately and provide a complimentary service as a gesture of apology.",
+    "draft_response": "Dear \u00bdan, we apologize for the inconvenience caused by the loss of your luggage. We have re-assigned our bellboy to deliver your luggage to you immediately. We will also provide a complimentary service as a gesture of apology. Please let us know if there is anything else we can do to make up for the inconvenience.\nSincerely, \u00bcotel Management"
+  },
+  "REV-003::The gym equipment was outdated and broken.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "Replace or update the gym equipment to ensure it is in good working condition.",
+    "draft_response": "Dear valued guest, Thank you for bringing this issue to our attention. We apologize for the inconvenience caused by the broken gym equipment. We will ensure that the issue is addressed promptly and the equipment is replaced or updated as soon as possible. If you have any further concerns, please do not hesitate to contact us."
+  },
+  "REV-004::The gym equipment was outdated and broken.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "The gym equipment should be replaced or repaired immediately.",
+    "draft_response": "Dear valued guest, Thank you for bringing this issue to our attention. We apologize for the inconvenience and will look into replacing or repairing the outdated gym equipment as soon as possible. Your satisfaction is our top priority, and we appreciate your feedback."
+  },
+  "REV-005::The Wi-Fi in room 402 was completely dead. Couldn't work.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "The Wi-Fi in room 402 needs to be repaired or replaced immediately to ensure the guest's connectivity.",
+    "draft_response": "Dear valued guest, We apologize for the inconvenience caused by the dead Wi-Fi in room 402. We will send our IT team to resolve the issue as soon as possible. Thank you for your patience and cooperation. Best regards, [Your Name]"
+  },
+  "REV-006::Our luggage was lost by the bellboy for 3 hours.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Re-assign the bellboy to ensure luggage is properly handled from now on.",
+    "draft_response": "Dear valued guest, we apologize for the inconvenience caused by the lost luggage. Our team is taking immediate action to prevent such incidents in the future. Please contact us if you require any assistance."
+  },
+  "REV-007::The gym equipment was outdated and broken.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "Please replace the gym equipment to ensure guest satisfaction and maintain a clean and safe environment.",
+    "draft_response": "Dear valued guest, thank you for bringing this issue to our attention. We apologize for the inconvenience caused by the outdated and broken gym equipment. We will take immediate action to replace it and ensure that our facilities meet the highest standards. If you have any further concerns, please do not hesitate to reach out to us. Thank you for your patience and understanding."
+  },
+  "REV-008::HOUSEKEEPING DIDN'T CLEAN OUR ROOM UNTIL 5 PM.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "The room was cleaned promptly after the guest reported the issue at 5 PM.",
+    "draft_response": "Dear valued guest, Thank you for bringing the issue with the room cleaning to our attention. We apologize for the inconvenience and are glad that we could address it promptly. We will review our cleaning schedule to ensure this does not happen again. Please accept our sincerest apologies and thank you for your patience."
+  },
+  "REV-009::The spa was incredible. Best massage I've ever had.::mock=False": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Consider providing feedback to the spa staff to help them improve their services and continue to offer exceptional experiences for future guests.",
+    "draft_response": "Dear valued guest, we are thrilled to hear that you had an incredible experience at our spa. We will pass on your compliments to our team to ensure they continue to provide exceptional service. Thank you for your kind words."
+  },
+  "REV-010::Housekeeping didn't clean our room until 5 PM.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Ensure timely room cleaning to maintain guest satisfaction.",
+    "draft_response": "Dear valued guest, sorry to hear that our housekeeping team didn't clean your room until 5 PM. We will make sure to improve our service standards and provide a cleaner room at the expected time. Thank you for your feedback."
+  },
+  "REV-011::The pool was closed for maintenance during our entire stay.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Schedule the pool maintenance during the guest's stay to minimize disruption.",
+    "draft_response": "Dear valued guest, We apologize for the inconvenience caused by the closed pool during your stay. We will ensure that our maintenance team schedules the necessary repairs during our next scheduled downtime."
+  },
+  "REV-012::The smart TV in the room wouldn't connect to the network.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Please contact our IT department to resolve the issue with the smart TV connecting to the network.",
+    "draft_response": "Dear valued guest, thank you for bringing this issue to our attention. We apologize for the inconvenience and will assist you in resolving the smart TV connectivity problem as soon as possible. Best regards, [Hotel Manager's Name]"
+  },
+  "REV-013::The elevator was out of order and we are on the 10th floor.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "The elevator has been reported out of order, please contact maintenance to arrange a repair.",
+    "draft_response": "Dear valued guest, sorry for the inconvenience. We will ensure the elevator is repaired as soon as possible. If you need assistance, please contact our maintenance team on [phone number]."
+  },
+  "REV-014::Room service took 2 hours to arrive. Food was cold.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Ensure timely room service delivery and maintain food quality.",
+    "draft_response": "Dear valued guest,\n\nSorry to hear that your room service took 2 hours to arrive and was served cold. We apologize for the inconvenience and will take immediate action to improve our service standards. Thank you for bringing this to our attention.\n\nBest regards, [Hotel Name] Management."
+  },
+  "REV-015::The walls are paper thin. Could hear the neighbors all night.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "Check and repair or replace the walls to reduce noise transmission.",
+    "draft_response": "Dear valued guest, thank you for sharing your concern about the noise level in your room. We apologize for the inconvenience and are taking immediate action to address the issue. We will ensure that the necessary repairs are made as soon as possible. If you have any further concerns, please do not hesitate to contact us."
+  },
+  "REV-016::THE GYM EQUIPMENT WAS OUTDATED AND BROKEN.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "The gym equipment should be inspected and replaced as soon as possible to ensure guest safety and satisfaction.",
+    "draft_response": "Dear valued guest, We apologize for the outdated and broken gym equipment at our hotel. Our maintenance team is working on replacing the equipment with new, functional units. We appreciate your feedback and hope to have the gym up and running soon."
+  },
+  "REV-017::the walls are paper thin. could hear the neighbors all night.::mock=False": {
+    "topic": "Facilities",
+    "urgency": "High",
+    "department": "Maintenance",
+    "suggested_solution": "Please upgrade the walls to improve soundproofing.",
+    "draft_response": "Dear valued guest, Thank you for your feedback regarding the noise levels in your room. We apologize for the inconvenience and will look into upgrading our walls to improve soundproofing. We appreciate your understanding and hope to have you stay with us again in the future."
+  },
+  "REV-018::Room service took 2 hours to arrive. Food was cold.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Improve room service delivery time and ensure food is served hot.",
+    "draft_response": "Dear valued guest, Thank you for bringing this to our attention. We apologize for the delay in room service and the cold food. We will look into this matter and take necessary steps to prevent such incidents in the future. If you have any further concerns, please do not hesitate to contact us."
+  },
+  "REV-019::The breakfast buffet was delicious with so many options.::mock=False": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Consider sharing feedback with the operations team to help improve future breakfast offerings.",
+    "draft_response": "Dear valued guest, thank you for taking the time to share your delightful experience with our breakfast buffet. We will definitely pass on your feedback to our management team to ensure our guests continue to enjoy an exceptional dining experience."
+  },
+  "REV-020::THE WI-FI IN ROOM 402 WAS COMPLETELY DEAD. COULDN'T WORK.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "The Wi-Fi in room 402 needs to be restarted or replaced, and the guest should contact IT Support for assistance.",
+    "draft_response": "Dear valued guest, I apologize for the inconvenience you experienced with the Wi-Fi in your room. Our IT Support team is on it and will have it resolved as soon as possible. Thank you for your patience and understanding."
+  },
+  "REV-021::The airport shuttle never showed up. Had to pay for a taxi.::mock=False": {
+    "topic": "Logistics",
+    "urgency": "High",
+    "department": "Operations",
+    "suggested_solution": "Contact Operations team to arrange for an alternative airport transportation solution.",
+    "draft_response": "Dear valued guest, We apologize for the inconvenience caused by the missed airport shuttle. We are investigating the matter and will arrange for an alternative transportation solution. Your stay with us will be made more comfortable, and we appreciate your patience and understanding. Best regards, [Your Name]"
+  },
+  "REV-022::The view from the rooftop bar is stunning. Will be back!::mock=False": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "We appreciate your feedback and are glad you enjoyed the view from our rooftop bar.",
+    "draft_response": "Dear [Guest], Thank you for your kind words about the view from our rooftop bar. We're thrilled to hear that you had a great experience and we look forward to welcoming you back on your next visit. Best regards, [Hotel Management]"
+  },
+  "REV-023::the keycard reader on our door kept failing. had to walk to reception 3 times.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Check the keycard reader and ensure it's functioning properly.",
+    "draft_response": "Dear valued guest, sorry to hear that the keycard reader was not working properly. We'll send someone to investigate and resolve the issue as soon as possible. Thank you for bringing this to our attention."
+  },
+  "REV-024::The spa was incredible. Best massage I've ever had.::mock=False": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Continue to provide exceptional service and amenities to maintain a high level of guest satisfaction.",
+    "draft_response": "Dear valued guest,\n\nThank you for your kind words about our spa services. We're thrilled to hear that you had an exceptional experience. We will continue to strive for excellence in all aspects of our hospitality.\n\nBest regards, [Hotel Name] Management"
+  },
+  "REV-025::The keycard reader on our door kept failing. Had to walk to reception 3 times.::mock=False": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "The keycard reader should be replaced or repaired urgently to prevent further inconvenience to the guest.",
+    "draft_response": "Dear valued guest,\nThank you for bringing this issue to our attention. We apologize for the inconvenience caused by the faulty keycard reader and are taking immediate action to have it replaced or repaired. We appreciate your patience and understanding as we work to resolve this issue.\nBest regards, [Your Name]"
+  },
+  "REV-026::The spa was incredible. Best massage I've ever had.::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-027::CHARGED FOR A LATE CHECKOUT THAT WE NEVER REQUESTED.::mock=True": {
+    "topic": "Billing",
+    "urgency": "High",
+    "department": "Finance",
+    "suggested_solution": "Audit folio against booking terms and process a refund for any duplicate or unagreed fee.",
+    "draft_response": "Dear Guest, we apologize for the billing discrepancy. Our finance team is reviewing your invoice and will follow up promptly."
+  },
+  "REV-028::THE KEYCARD READER ON OUR DOOR KEPT FAILING. HAD TO WALK TO RECEPTION 3 TIMES.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-029::The Wi-Fi in room 402 was completely dead. Couldn't work.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-030::CHARGED FOR A LATE CHECKOUT THAT WE NEVER REQUESTED.::mock=True": {
+    "topic": "Billing",
+    "urgency": "High",
+    "department": "Finance",
+    "suggested_solution": "Audit folio against booking terms and process a refund for any duplicate or unagreed fee.",
+    "draft_response": "Dear Guest, we apologize for the billing discrepancy. Our finance team is reviewing your invoice and will follow up promptly."
+  },
+  "REV-031::The view from the rooftop bar is stunning. Will be back!::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-032::The walls are paper thin. Could hear the neighbors all night.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-033::The booking site said breakfast was included, but reception charged us \u20ac20.::mock=True": {
+    "topic": "Billing",
+    "urgency": "High",
+    "department": "Finance",
+    "suggested_solution": "Audit folio against booking terms and process a refund for any duplicate or unagreed fee.",
+    "draft_response": "Dear Guest, we apologize for the billing discrepancy. Our finance team is reviewing your invoice and will follow up promptly."
+  },
+  "REV-034::Air conditioning broke down in the middle of the night. No sleep.::mock=True": {
+    "topic": "Technical",
+    "urgency": "High",
+    "department": "IT Support",
+    "suggested_solution": "Dispatch technician to room immediately to reset network/hardware and verify fix.",
+    "draft_response": "Dear Guest, we sincerely apologize for the technical issue during your stay. Our IT team is addressing this right away."
+  },
+  "REV-035::The spa was incredible. Best massage I've ever had.::mock=True": {
+    "topic": "General Praise",
+    "urgency": "Low",
+    "department": "Management",
+    "suggested_solution": "Share positive feedback with department heads for staff recognition.",
+    "draft_response": "Thank you for your kind review! We are delighted you enjoyed your stay and hope to welcome you back soon."
+  },
+  "REV-036::THE GYM EQUIPMENT WAS OUTDATED AND BROKEN.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  },
+  "REV-037::Room service took 2 hours to arrive. Food was cold.::mock=True": {
+    "topic": "Logistics",
+    "urgency": "Medium",
+    "department": "Operations",
+    "suggested_solution": "Trace service delay root cause with shift lead and update SOP handoffs.",
+    "draft_response": "Dear Guest, we regret the delay in service. We have logged your feedback with our operations team to improve response times."
+  },
+  "REV-038::The booking site said breakfast was included, but reception charged us \u20ac20.::mock=True": {
+    "topic": "Billing",
+    "urgency": "High",
+    "department": "Finance",
+    "suggested_solution": "Audit folio against booking terms and process a refund for any duplicate or unagreed fee.",
+    "draft_response": "Dear Guest, we apologize for the billing discrepancy. Our finance team is reviewing your invoice and will follow up promptly."
+  },
+  "REV-039::charged for a late checkout that we never requested.::mock=True": {
+    "topic": "Billing",
+    "urgency": "High",
+    "department": "Finance",
+    "suggested_solution": "Audit folio against booking terms and process a refund for any duplicate or unagreed fee.",
+    "draft_response": "Dear Guest, we apologize for the billing discrepancy. Our finance team is reviewing your invoice and will follow up promptly."
+  },
+  "REV-040::THE POOL WAS CLOSED FOR MAINTENANCE DURING OUR ENTIRE STAY.::mock=True": {
+    "topic": "Facilities",
+    "urgency": "Medium",
+    "department": "Maintenance",
+    "suggested_solution": "Log preventive/corrective maintenance order and update live facility status for guests.",
+    "draft_response": "Dear Guest, we apologize for the facility inconvenience during your visit. Our maintenance team is working on resolution."
+  }
+}

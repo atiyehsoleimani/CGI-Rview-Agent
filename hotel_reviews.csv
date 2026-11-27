@@ -1,0 +1,101 @@
+review_id,customer_name,date,rating,review_text
+REV-001,Diana,2026-10-15,1,the airport shuttle never showed up. had to pay for a taxi.
+REV-002,Tina,2026-10-29,1,Our luggage was lost by the bellboy for 3 hours.
+REV-003,George,2026-10-08,1,The gym equipment was outdated and broken.
+REV-004,Ian,2026-10-19,1,The gym equipment was outdated and broken.
+REV-005,Fiona,2026-10-07,1,The Wi-Fi in room 402 was completely dead. Couldn't work.
+REV-006,Nina,2026-10-29,1,Our luggage was lost by the bellboy for 3 hours.
+REV-007,Laura,2026-11-04,1,The gym equipment was outdated and broken.
+REV-008,Nina,2026-11-06,1,HOUSEKEEPING DIDN'T CLEAN OUR ROOM UNTIL 5 PM.
+REV-009,Oscar,2026-10-03,5,The spa was incredible. Best massage I've ever had.
+REV-010,Charlie,2026-10-08,1,Housekeeping didn't clean our room until 5 PM.
+REV-011,Alice,2026-11-13,1,The pool was closed for maintenance during our entire stay.
+REV-012,Quinn,2026-11-04,1,The smart TV in the room wouldn't connect to the network.
+REV-013,Kevin,2026-10-17,1,The elevator was out of order and we are on the 10th floor.
+REV-014,Ian,2026-10-31,1,Room service took 2 hours to arrive. Food was cold.
+REV-015,Alice,2026-10-21,1,The walls are paper thin. Could hear the neighbors all night.
+REV-016,Quinn,2026-10-08,1,THE GYM EQUIPMENT WAS OUTDATED AND BROKEN.
+REV-017,Julia,2026-11-06,1,the walls are paper thin. could hear the neighbors all night.
+REV-018,Fiona,2026-11-16,1,Room service took 2 hours to arrive. Food was cold.
+REV-019,Evan,2026-10-20,5,The breakfast buffet was delicious with so many options.
+REV-020,Kevin,2026-10-26,1,THE WI-FI IN ROOM 402 WAS COMPLETELY DEAD. COULDN'T WORK.
+REV-021,Tina,2026-11-11,1,The airport shuttle never showed up. Had to pay for a taxi.
+REV-022,George,2026-10-16,5,The view from the rooftop bar is stunning. Will be back!
+REV-023,George,2026-11-03,1,the keycard reader on our door kept failing. had to walk to reception 3 times.
+REV-024,Rachel,2026-11-03,5,The spa was incredible. Best massage I've ever had.
+REV-025,Evan,2026-11-10,1,The keycard reader on our door kept failing. Had to walk to reception 3 times.
+REV-026,Oscar,2026-11-18,5,The spa was incredible. Best massage I've ever had.
+REV-027,Tina,2026-11-07,1,CHARGED FOR A LATE CHECKOUT THAT WE NEVER REQUESTED.
+REV-028,Kevin,2026-10-01,1,THE KEYCARD READER ON OUR DOOR KEPT FAILING. HAD TO WALK TO RECEPTION 3 TIMES.
+REV-029,Alice,2026-11-11,1,The Wi-Fi in room 402 was completely dead. Couldn't work.
+REV-030,Quinn,2026-10-22,1,CHARGED FOR A LATE CHECKOUT THAT WE NEVER REQUESTED.
+REV-031,Fiona,2026-11-20,5,The view from the rooftop bar is stunning. Will be back!
+REV-032,Nina,2026-10-12,1,The walls are paper thin. Could hear the neighbors all night.
+REV-033,Paula,2026-11-02,1,"The booking site said breakfast was included, but reception charged us €20."
+REV-034,Diana,2026-10-30,1,Air conditioning broke down in the middle of the night. No sleep.
+REV-035,Evan,2026-10-23,5,The spa was incredible. Best massage I've ever had.
+REV-036,Evan,2026-11-07,1,THE GYM EQUIPMENT WAS OUTDATED AND BROKEN.
+REV-037,George,2026-11-16,1,Room service took 2 hours to arrive. Food was cold.
+REV-038,Quinn,2026-11-16,1,"The booking site said breakfast was included, but reception charged us €20."
+REV-039,Alice,2026-11-19,1,charged for a late checkout that we never requested.
+REV-040,George,2026-11-04,1,THE POOL WAS CLOSED FOR MAINTENANCE DURING OUR ENTIRE STAY.
+REV-041,Rachel,2026-10-31,1,The elevator was out of order and we are on the 10th floor.
+REV-042,Laura,2026-10-17,5,the spa was incredible. best massage i've ever had.
+REV-043,Fiona,2026-11-07,1,the wi-fi in room 402 was completely dead. couldn't work.
+REV-044,Quinn,2026-10-14,1,The pool was closed for maintenance during our entire stay.
+REV-045,Quinn,2026-11-17,1,THE SMART TV IN THE ROOM WOULDN'T CONNECT TO THE NETWORK.
+REV-046,Tina,2026-11-04,1,The airport shuttle never showed up. Had to pay for a taxi.
+REV-047,Bob,2026-10-17,1,The keycard reader on our door kept failing. Had to walk to reception 3 times.
+REV-048,Kevin,2026-10-26,1,Hidden resort fee at checkout that wasn't mentioned online.
+REV-049,Julia,2026-10-03,1,The pool was closed for maintenance during our entire stay.
+REV-050,Evan,2026-10-24,1,The keycard reader on our door kept failing. Had to walk to reception 3 times.
+REV-051,Tina,2026-10-15,1,The smart TV in the room wouldn't connect to the network.
+REV-052,Paula,2026-11-07,1,I was charged twice for the minibar. Please refund.
+REV-053,George,2026-11-11,5,The view from the rooftop bar is stunning. Will be back!
+REV-054,Bob,2026-11-01,5,the spa was incredible. best massage i've ever had.
+REV-055,Quinn,2026-10-24,5,"beautiful hotel, amazing staff, perfect location!"
+REV-056,Oscar,2026-11-14,1,The pool was closed for maintenance during our entire stay.
+REV-057,Julia,2026-10-28,1,THE POOL WAS CLOSED FOR MAINTENANCE DURING OUR ENTIRE STAY.
+REV-058,George,2026-11-18,1,The keycard reader on our door kept failing. Had to walk to reception 3 times.
+REV-059,Nina,2026-10-27,1,Charged for a late checkout that we never requested.
+REV-060,Rachel,2026-10-03,1,The walls are paper thin. Could hear the neighbors all night.
+REV-061,Steve,2026-11-14,1,i was charged twice for the minibar. please refund.
+REV-062,George,2026-11-07,1,Air conditioning broke down in the middle of the night. No sleep.
+REV-063,Evan,2026-10-04,1,"The booking site said breakfast was included, but reception charged us €20."
+REV-064,Julia,2026-11-18,1,THE WALLS ARE PAPER THIN. COULD HEAR THE NEIGHBORS ALL NIGHT.
+REV-065,Fiona,2026-10-23,5,THE SPA WAS INCREDIBLE. BEST MASSAGE I'VE EVER HAD.
+REV-066,Kevin,2026-11-10,1,The gym equipment was outdated and broken.
+REV-067,Mike,2026-11-17,1,the wi-fi in room 402 was completely dead. couldn't work.
+REV-068,Fiona,2026-11-01,1,our luggage was lost by the bellboy for 3 hours.
+REV-069,Laura,2026-10-22,1,The smart TV in the room wouldn't connect to the network.
+REV-070,Quinn,2026-11-01,1,Hidden resort fee at checkout that wasn't mentioned online.
+REV-071,Paula,2026-10-05,1,The airport shuttle never showed up. Had to pay for a taxi.
+REV-072,Quinn,2026-11-04,5,the spa was incredible. best massage i've ever had.
+REV-073,Julia,2026-11-04,1,charged for a late checkout that we never requested.
+REV-074,Diana,2026-11-12,1,ROOM SERVICE TOOK 2 HOURS TO ARRIVE. FOOD WAS COLD.
+REV-075,Evan,2026-10-25,1,The pool was closed for maintenance during our entire stay.
+REV-076,Laura,2026-11-01,1,The smart TV in the room wouldn't connect to the network.
+REV-077,Kevin,2026-11-03,1,Air conditioning broke down in the middle of the night. No sleep.
+REV-078,Steve,2026-11-06,1,The Wi-Fi in room 402 was completely dead. Couldn't work.
+REV-079,Paula,2026-10-21,1,Hidden resort fee at checkout that wasn't mentioned online.
+REV-080,Alice,2026-10-13,1,Room service took 2 hours to arrive. Food was cold.
+REV-081,Oscar,2026-11-09,1,Hidden resort fee at checkout that wasn't mentioned online.
+REV-082,Quinn,2026-11-10,1,The gym equipment was outdated and broken.
+REV-083,Paula,2026-10-30,1,The Wi-Fi in room 402 was completely dead. Couldn't work.
+REV-084,Paula,2026-11-04,1,"the booking site said breakfast was included, but reception charged us €20."
+REV-085,Oscar,2026-11-04,1,The airport shuttle never showed up. Had to pay for a taxi.
+REV-086,George,2026-10-27,1,The elevator was out of order and we are on the 10th floor.
+REV-087,Mike,2026-10-11,5,THE BREAKFAST BUFFET WAS DELICIOUS WITH SO MANY OPTIONS.
+REV-088,Tina,2026-11-02,1,The airport shuttle never showed up. Had to pay for a taxi.
+REV-089,Oscar,2026-10-11,5,The breakfast buffet was delicious with so many options.
+REV-090,Evan,2026-10-29,1,the pool was closed for maintenance during our entire stay.
+REV-091,George,2026-11-17,5,The view from the rooftop bar is stunning. Will be back!
+REV-092,Nina,2026-10-16,1,Our luggage was lost by the bellboy for 3 hours.
+REV-093,Hannah,2026-10-18,1,The pool was closed for maintenance during our entire stay.
+REV-094,Kevin,2026-11-09,1,"the booking site said breakfast was included, but reception charged us €20."
+REV-095,Kevin,2026-11-02,5,"Beautiful hotel, amazing staff, perfect location!"
+REV-096,Diana,2026-11-01,1,The gym equipment was outdated and broken.
+REV-097,Tina,2026-10-09,1,The keycard reader on our door kept failing. Had to walk to reception 3 times.
+REV-098,Tina,2026-10-05,1,Housekeeping didn't clean our room until 5 PM.
+REV-099,Steve,2026-11-02,5,The breakfast buffet was delicious with so many options.
+REV-100,Kevin,2026-10-21,1,Our luggage was lost by the bellboy for 3 hours.
