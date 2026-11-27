@@ -90,7 +90,8 @@ class ReviewAgent:
                     {"role": "assistant", "content": None, "tool_calls": calls},
                 ]
                 messages.extend({"role": "tool", "tool_call_id": call["id"], "content": json.dumps(outputs[call["function"]["name"]], ensure_ascii=False)} for call in calls)
-                response = self.client.chat.completions.create(model=self.model, messages=messages, response_format={"type": "json_object"}, temperature=0)
+                # Thinking tokens made local generation exceed the app's request timeout.
+                response = self.client.chat.completions.create(model=self.model, messages=messages, response_format={"type": "json_object"}, temperature=0, reasoning_effort="none")
                 content = response.choices[0].message.content or ""
                 cleaned = re.sub(r"<think>.*?</think>", "", content, flags=re.S).strip()
                 cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned).strip()
