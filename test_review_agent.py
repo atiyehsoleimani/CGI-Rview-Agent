@@ -149,8 +149,8 @@ class AgentTests(unittest.TestCase):
         result = agent.run({"review_text": "pool closed"}, BASELINE)
         self.assertEqual(set(agent.tools), {"search_knowledge", "find_erp_evidence"})
         self.assertEqual(result["generation_mode"], "model_grounded")
-        self.assertIn("[K1]", result["suggested_solution"])
-        self.assertIn("[ERP:assets:3]", result["suggested_solution"])
+        self.assertEqual(result["suggested_solution"], "Confirm pool status and notify guests.")
+        self.assertEqual({s["source_id"] for s in result["sources"]}, {"K1", "ERP:assets:3"})
         self.assertIn("page 2", format_sources(result["sources"]))
         self.assertEqual(len(result["tool_trace"]), 2)
 

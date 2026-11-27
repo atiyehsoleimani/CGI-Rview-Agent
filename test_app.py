@@ -22,7 +22,7 @@ class AppTests(unittest.TestCase):
             app = AppTest.from_string(source, default_timeout=60).run()
             self.assertEqual(len(app.exception), 0, str(app.exception))
             processed = app.session_state["processed_df"]
-            self.assertEqual(len(processed), 25)
+            self.assertEqual(len(processed), 5)
             self.assertTrue(all(len(trace) == 2 for trace in processed["tool_trace"]))
             self.assertTrue(all(mode == "lexical_fallback" for mode in processed["retrieval_mode"]))
 

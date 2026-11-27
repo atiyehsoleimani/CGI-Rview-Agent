@@ -201,7 +201,7 @@ if "quick_urgency" not in st.session_state:
 # --- SIDEBAR CONTROLS ---
 with st.sidebar:
     st.header("⚙️ Triage & Demo Controls")
-    sample_size = st.slider("Reviews to analyze", min_value=10, max_value=100, value=25, step=5)
+    sample_size = st.slider("Reviews to analyze", min_value=5, max_value=100, value=5, step=5)
     use_mock_only = st.checkbox("Use offline evidence demo (skip Ollama)", value=False)
     use_disk_cache = st.checkbox("Use disk cache (`triage_cache.json`)", value=True)
 
@@ -233,7 +233,7 @@ with st.expander("Analyze a review with knowledge and ERP evidence"):
             st.warning("Enter a review to analyze.")
     if "custom_analysis" in st.session_state:
         custom = st.session_state["custom_analysis"]
-        st.write(custom["suggested_solution"])
+        st.write(custom["suggested_solution"].replace("\n", "\n\n"))
         render_evidence(custom)
         st.write(custom["draft_response"])
 

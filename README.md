@@ -16,9 +16,10 @@ executes exactly two read-only tools:
    are exposed in the result.
 
 The model extends the recommended actions with the retrieved policies and
-records. Each action must reference supplied source IDs, for example `[K1]`
-or `[ERP:billing_charges:18]`. The application displays the corresponding
-handbook page or ERP table/row, with the actual excerpt or record. Jira
+records. Each action must reference supplied source IDs, for example `K1`
+or `ERP:billing_charges:18`. These IDs are left out of the recommended action
+text; the application lists them under **Cited knowledge and ERP records**
+with the handbook page or ERP table/row and the actual excerpt or record. Jira
 descriptions and JSON exports include the source details and limitations.
 Citation validation checks that sources exist and both tools are represented
 when both return evidence. It cannot prove that every model interpretation is
